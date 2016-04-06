@@ -1,1 +1,1 @@
-- [Setup Gyrids](gyrid_setup)
+- [Setup Gyrids](Gyrid-setup)
