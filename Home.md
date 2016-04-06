@@ -1,0 +1,1 @@
+- [Setup Gyrids](gyrid_setup)
