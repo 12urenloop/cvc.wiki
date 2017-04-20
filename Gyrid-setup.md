@@ -8,3 +8,4 @@
 - When NTP has run (and so the time is correctly set), run `hwclock -w`
 - If the old gyrid code is used, apply [this patch](https://github.com/ZeusWPI/12urenloop/issues/114#issuecomment-206234613)
 - Add `popen(["/etc/init.d/bluetooth", "restart"])` na dbus restart
+- Verwijder wifi lijn in scanmanager
