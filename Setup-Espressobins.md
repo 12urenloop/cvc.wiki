@@ -1,5 +1,6 @@
 Installeer ubuntu 16.04 volgens de instructies [hierzo](http://wiki.espressobin.net/tiki-index.php?page=Boot+from+removable+storage+-+Ubuntu#Preparing_removable_media_2)
 
+  * smijt een ethernetkabel in de meest rechtse poort en verbind het ander eind met een netwerk waar dhcp op draait
   * voeg een wachtwoord toe met `passwd` (default "tetten")
   * voer `systemctl disable ondemand` en `pkill ondemand` uit om ervoor te zorgen dat er geen kernel panics gebeuren
   * voer `ifconfig eth0 up` en `dhclient wan` uit om te kunnen verbinden met het wereldwijde web
