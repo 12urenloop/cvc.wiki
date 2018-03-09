@@ -9,6 +9,18 @@ Installeer ubuntu 16.04 volgens de instructies [hierzo](http://wiki.espressobin.
     - installeer ssh met `aptitude install openssh-server`
     - installeer brctl met `aptitude install bridge-utils`
 
+int kort, met een scriptje: (copypasten en met `chmod 700` executable maken)
+```
+systemctl disable ondemand
+pkill ondemand
+ifconfig eth0 up
+dhclient wan
+sudo apt-get update
+sudo apt-get --yes install aptitude
+aptitude --yes install openssh-server
+aptitude --yes install bridge-utils
+```
+
 ### networking setup
 eerst en vooral moet er bij boot een bridge aangemaakt worden. Voeg de volgende commandos toe aan `/etc/rc.local`
 ```
