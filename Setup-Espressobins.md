@@ -36,7 +36,7 @@ iface wan inet static
 ```
 
 ### SSH setup
-  * na het succesvol installeren van openssh, pas de lijn `PermitRootLogin without-password` aan naar `PermitRootLogin yes`
+  * na het succesvol installeren van openssh, pas de lijn `PermitRootLogin without-password` aan naar `PermitRootLogin yes` in `/etc/ssh/ssh_config`
   * herstart de ssh service met `sudo service ssh restart`
   * kopieer uw lokale key naar de ebin met `ssh-copy-id root@<IP>`
 
