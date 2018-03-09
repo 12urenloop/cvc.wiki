@@ -4,6 +4,7 @@ Installeer ubuntu 16.04 volgens de instructies [hierzo](http://wiki.espressobin.
   * voeg een wachtwoord toe met `passwd` (default "tetten")
   * voer `systemctl disable ondemand` en `pkill ondemand` uit om ervoor te zorgen dat er geen kernel panics gebeuren
   * voer `ifconfig eth0 up` en `dhclient wan` uit om te kunnen verbinden met het wereldwijde web
+  * update apt met `sudo apt-get update`
   * voor uw eigen gemak, installer `aptitude` met `sudo apt-get install aptitude`
 installeer ssh met `aptitude install openssh-server`
 
