@@ -12,12 +12,8 @@ Installeer ubuntu 16.04 volgens de instructies [hierzo](http://wiki.espressobin.
 ### networking setup
 eerst en vooral moet er bij boot een bridge aangemaakt worden. Voeg de volgende commandos toe aan `/etc/rc.local`
 ```
-# add the bridge
+# add a bridge called br0 to the interfaces
 brctl addbr br0 
-
-# add the interfaces to the bridge
-brctl addif br0 lan0 
-brctl addif br0 lan1
 ```
 
 copypaste de volgende config naar `/etc/network/interfaces` en pas de config toe met `/etc/init.d/networking restart` (of een reboot)
