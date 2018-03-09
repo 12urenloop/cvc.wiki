@@ -1,4 +1,4 @@
-Installeer ubuntu 16.04 volgens de instructies [hierzo](http://wiki.espressobin.net/tiki-index.php?page=Boot+from+removable+storage+-+Ubuntu)
+Installeer ubuntu 16.04 volgens de instructies [hierzo](http://wiki.espressobin.net/tiki-index.php?page=Boot+from+removable+storage+-+Ubuntu#Preparing_removable_media_2)
 
   * voeg een wachtwoord toe met `passwd` (default "tetten")
   * voer `systemctl disable ondemand` en `pkill ondemand` uit om ervoor te zorgen dat er geen kernel panics gebeuren
