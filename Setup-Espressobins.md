@@ -10,7 +10,7 @@ Installeer ubuntu 16.04 volgens de instructies [hierzo](http://wiki.espressobin.
     - installeer brctl met `aptitude install bridge-utils`
 
 ### networking setup
-eerst en vooral moet er bij boot een bridge aangemaakt worden. Voeg de volgende commandos toe aan `rc.local`
+eerst en vooral moet er bij boot een bridge aangemaakt worden. Voeg de volgende commandos toe aan `/etc/rc.local`
 ```
 # add the bridge
 brctl addbr br0 
@@ -20,7 +20,7 @@ brctl addif br0 lan0
 brctl addif br0 lan1
 ```
 
-copypaste de volgende config naar `/etc/network/interfaces` en pas de config toe met `/etc/init.d/networking restart`
+copypaste de volgende config naar `/etc/network/interfaces` en pas de config toe met `/etc/init.d/networking restart` (of een reboot)
 
 ```
 # interfaces(5) file used by ifup(8) and ifdown(8)
