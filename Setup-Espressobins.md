@@ -55,8 +55,8 @@ iface lan1 inet manual
 auto br0
 iface br0 inet static
         address xxx.xxx.xxx.xxx
+        netmask 255.255.255.0
         gateway xxx.xxx.xxx.xxx
-        netmask xxx.xxx.xxx.xxx
 
         bridge_ports lan0 lan1
 ```
