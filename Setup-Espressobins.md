@@ -10,6 +10,16 @@ Installeer ubuntu 16.04 volgens de instructies [hierzo](http://wiki.espressobin.
     - installeer brctl met `aptitude install bridge-utils`
 
 ### networking setup
+eerst en vooral moet er bij boot een bridge aangemaakt worden. Voeg de volgende commandos toe aan `rc.local`
+```
+# add the bridge
+brctl addbr br0 
+
+# add the interfaces to the bridge
+brctl addif br0 lan0 
+brctl addif br0 lan1
+```
+
 copypaste de volgende config naar `/etc/network/interfaces` en pas de config toe met `/etc/init.d/networking restart`
 
 ```
@@ -21,19 +31,26 @@ source-directory /etc/network/interfaces.d
 auto lo
 iface lo inet loopback
 
-# bring up the physical NIC
-auto eth0
-iface eth0 inet manual
-       pre-up ip link set eth0 up
-       post-down ip link set eth0 down
+# configure lan0 so it correctly sets up on boot
+auto lan0
+allow-hotplug lan0
+iface lan0 inet manual
+        pre-up ip link set eth0 up
 
-# bring up the wan port to the NIC
-auto wan
-iface wan inet static
-       pre-up ip link set eth0 up
-       address xxx.xxx.xxx.xxx
-       netmask xxx.xxx.xxx.xxx
-       gateway xxx.xxx.xxx.xxx
+# configure lan1 so it correctly sets up on boot
+auto lan1
+allow-hotplug lan1
+iface lan1 inet manual
+        pre-up ip link set eth0 up
+
+# configure the bridge
+auto br0
+iface br0 inet static
+        address 10.0.0.79
+        gateway 10.0.0.1
+        netmask 255.255.255.0
+
+        bride_ports lan0 lan1
 ```
 
 ### SSH setup
