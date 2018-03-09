@@ -50,7 +50,7 @@ iface br0 inet static
         gateway xxx.xxx.xxx.xxx
         netmask xxx.xxx.xxx.xxx
 
-        bride_ports lan0 lan1
+        bridge_ports lan0 lan1
 ```
 
 ### SSH setup
