@@ -6,7 +6,8 @@ Installeer ubuntu 16.04 volgens de instructies [hierzo](http://wiki.espressobin.
   * voer `ifconfig eth0 up` en `dhclient wan` uit om te kunnen verbinden met het wereldwijde web
   * update apt met `sudo apt-get update`
   * voor uw eigen gemak, installer `aptitude` met `sudo apt-get install aptitude`
-installeer ssh met `aptitude install openssh-server`
+    - installeer ssh met `aptitude install openssh-server`
+    - installeer brctl met `aptitude install bridge-utils`
 
 ### networking setup
 copypaste de volgende config naar `/etc/network/interfaces` en pas de config toe met `/etc/init.d/networking restart`
