@@ -46,9 +46,9 @@ iface lan1 inet manual
 # configure the bridge
 auto br0
 iface br0 inet static
-        address 10.0.0.79
-        gateway 10.0.0.1
-        netmask 255.255.255.0
+        address xxx.xxx.xxx.xxx
+        gateway xxx.xxx.xxx.xxx
+        netmask xxx.xxx.xxx.xxx
 
         bride_ports lan0 lan1
 ```
