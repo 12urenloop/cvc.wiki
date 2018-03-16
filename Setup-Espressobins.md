@@ -1,27 +1,9 @@
 Download ubuntu 16.04 [hierzo](http://espressobin.net/tech-spec/) en installeer hem volgens de instructies [hierzo](http://wiki.espressobin.net/tiki-index.php?page=Boot+from+removable+storage+-+Ubuntu#Preparing_removable_media_2)
 
-  * smijt een ethernetkabel in de meest rechtse poort en verbind het ander eind met een netwerk waar dhcp op draait
-  * voeg een wachtwoord toe met `passwd` (default "tetten")
-  * voer `systemctl disable ondemand` en `pkill ondemand` uit om ervoor te zorgen dat er geen kernel panics gebeuren
-  * voer `ifconfig eth0 up` en `dhclient wan` uit om te kunnen verbinden met het wereldwijde web
-  * update apt met `sudo apt-get update`
-  * voor uw eigen gemak, installer `aptitude` met `sudo apt-get install aptitude`
-    - installeer ssh met `aptitude install openssh-server`
-    - installeer brctl met `aptitude install bridge-utils`
+  * smijt een ethernetkabel in de middelste poort en verbind het ander eind met een netwerk waar dhcp op draait
+  * voeg een wachtwoord toe met `passwd` (default "tettentetten")
 
-int kort, met een scriptje: (copypasten en met `chmod 700` executable maken)
-```
-systemctl disable ondemand
-pkill ondemand
-ifconfig eth0 up
-dhclient wan
-sudo apt-get update
-sudo apt-get --yes install aptitude
-aptitude --yes install openssh-server
-aptitude --yes install bridge-utils
-```
-
-### networking setup
+### networking setup [outdated voor armbian]
 eerst en vooral moet er bij boot een bridge aangemaakt worden. Voeg de volgende commandos toe aan `/etc/rc.local`
 ```
 # add a bridge called br0 to the interfaces
