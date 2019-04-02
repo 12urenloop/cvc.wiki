@@ -1,1 +1,1 @@
-- [Setup Gyrids](Gyrid-setup)
+Moved to <https://github.com/12urenloop/docs.12urenloop>.
